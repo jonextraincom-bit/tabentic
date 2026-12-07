@@ -13,6 +13,9 @@ Made for Etsy sellers, freelancers and small online shops who are tired of copy-
 - **Talks with you, hands-free.** Tap the mic and speak, or type. Cut her off any time and she picks up where she left off.
 - **Guided tour.** Sky walks you through every part of the site and dashboard, shows a short demo for each section and asks about your work so her examples fit you.
 - **Answers first, acts second.** Questions get answers. Jobs start only when you ask, and she tells you her plan before she begins.
+- **Shows you, not just tells you.** Wherever Sky goes on the page, she scrolls to it and highlights it with an outline and label while she talks.
+- **Explains, then gets out of the way.** After each explanation she asks if you have questions. Say no, or stay quiet, and she closes the demo and herself.
+- **Fills in forms with you.** Sky can fill out a form for you, but only after you say yes, and she asks again before anything is submitted.
 - **Fast.** Common questions are answered instantly. Bigger answers start streaming in about a second.
 
 ## What Sky does
@@ -25,6 +28,10 @@ Made for Etsy sellers, freelancers and small online shops who are tired of copy-
 | "Summarize this YouTube video" | Reads the video and lists the key points with timestamps |
 | "Watch this page and tell me when the price changes" | Checks the page for you and alerts you when it changes |
 | "Every Monday at 9am check my competitor's shop and email me what changed" | Shows the steps, you approve them once, then it runs on schedule |
+| "Make a promo video for my product" | Opens Video Studio with a template filled in. Preview it live, then render the video or image on your own computer |
+| "Research and draft an Etsy listing" | Researches, writes the title, description and 13 tags, fills your listing form and saves it as a **draft** after you say yes |
+| "Write a blog post about…" | Writes an original post that cites at least two sources she read, and saves it as a draft |
+| "Help me set up my YouTube channel" | Fills in your channel name, description and links for you to review. Publishing stays with you |
 
 ## How a job works
 
@@ -63,6 +70,7 @@ Ready-to-use prompts are in the [recipes](recipes/) folder. Copy one into Sky an
 
 ## What's new
 
+- **Dec 6, 2026:** Video Studio (promo videos, Etsy listing videos, YouTube Shorts, thumbnails and product images, rendered on your computer). Research-and-draft for Etsy listings, blog posts and YouTube channel setup, always draft-only with your approval. Sky now highlights whatever she's explaining, rotates her demos, closes herself when you're done, and fills forms only after a yes. One new logo across the whole site.
 - **Dec 2026:** Sky speaks first and introduces herself, full guided tours with demos, faster answers, and she now asks before bigger or risky jobs.
 
 ## Feedback
