@@ -8,6 +8,18 @@ Made for Etsy sellers, freelancers and small online shops who are tired of copy-
 
 ---
 
+## Screenshots
+
+Public, signed-out pages on [tabentic.com](https://www.tabentic.com), captured December 5, 2026.
+
+| Homepage | Pricing |
+|---|---|
+| ![Tabentic homepage, with Sky introducing herself](docs/screenshots/home-hero.png) | ![Monthly plans: Free, Starter $9, Pro $19, Power $39](docs/screenshots/pricing.png) |
+
+| Install the Chrome extension | Support |
+|---|---|
+| ![Install the Tabentic Connector](docs/screenshots/install.png) | ![Support page and contact form](docs/screenshots/support.png) |
+
 ## Meet Sky, your voice guide
 
 - **Talks with you, hands-free.** Tap the mic and speak, or type. Cut her off any time and she picks up where she left off.

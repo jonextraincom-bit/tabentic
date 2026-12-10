@@ -1,4 +1,4 @@
-# Cyber Monday price-drop watch
+# Price-drop watch
 
 **Say to Sky (with the product page open):**
 > Watch this page and tell me when the price drops below **$[target]**.
