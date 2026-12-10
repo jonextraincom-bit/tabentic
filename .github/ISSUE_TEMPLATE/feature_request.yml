@@ -1,0 +1,33 @@
+name: Feature request
+description: Suggest a recipe, workflow, or product improvement
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing an idea. This repo is for public docs and recipes; the core app source is not public. Describe the job you want Sky to do. Please do not include passwords, customer data, or other private information.
+  - type: textarea
+    id: job
+    attributes:
+      label: What do you want Sky to do?
+      description: Describe the task in your own words. What tabs or sites are involved, and what would a good result look like?
+      placeholder: For example, "Once a week, check my Etsy shop for lapsed listings and draft a short update I can review."
+    validations:
+      required: true
+  - type: dropdown
+    id: who
+    attributes:
+      label: Who is this for?
+      options:
+        - Etsy seller
+        - Freelancer
+        - Small online shop
+        - Other / general
+    validations:
+      required: false
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else?
+      description: Optional context, examples, or links to a public page (not a login-only screen).

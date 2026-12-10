@@ -4,7 +4,7 @@ Tell Sky what you need in plain words, typed or spoken. She opens the sites, rea
 
 Made for Etsy sellers, freelancers and small online shops who are tired of copy-pasting pages into ChatGPT and repeating the same research every week.
 
-**[Try it free, no signup](https://www.tabentic.com/app)** · [Add the Chrome extension](https://www.tabentic.com/install) · [Pricing](https://www.tabentic.com/pricing)
+**[Try it free, no signup](https://www.tabentic.com/app)** · [Add the Chrome extension](https://www.tabentic.com/install) · [Chrome Web Store](https://chromewebstore.google.com/detail/tabentic-connector/mflkmacalibfeiopafmehigedobihcjg) · [Pricing](https://www.tabentic.com/pricing)
 
 ---
 
@@ -59,13 +59,22 @@ Made for Etsy sellers, freelancers and small online shops who are tired of copy-
 
 Monthly billing, cancel in one click. Details on the [pricing page](https://www.tabentic.com/pricing).
 
+## Privacy, in short
+
+Summarized from the [Privacy Policy](https://www.tabentic.com/privacy) (last updated November 14, 2026). The policy is the official source.
+
+- The extension reads page content only in a tab you choose, when you ask Tabentic to work there. It does not read your browsing history, passwords or cookies, and it does not run in the background on pages you have not shared.
+- Actions (clicks, typing and form filling) happen only in that tab and only after you press Approve on each step. Stop halts everything.
+- Tabentic says it does not sell your data and does not use it for advertising, and that page content you share is not used by Tabentic to train AI models.
+- To delete your account and data, email [support@tabentic.com](mailto:support@tabentic.com) from your account email.
+
 ## Free recipes
 
 Ready-to-use prompts are in the [recipes](recipes/) folder. Copy one into Sky and adjust it to your shop or project.
 
 ## Requirements
 
-- Google Chrome on a computer for tasks in your tabs (the free [Tabentic Connector](https://www.tabentic.com/install) extension).
+- Google Chrome on a computer for tasks in your tabs (the free [Tabentic Connector](https://www.tabentic.com/install) extension, also on the [Chrome Web Store](https://chromewebstore.google.com/detail/tabentic-connector/mflkmacalibfeiopafmehigedobihcjg)).
 - Tours and questions with Sky also work on phones and tablets.
 
 ## What's new
@@ -75,4 +84,4 @@ Ready-to-use prompts are in the [recipes](recipes/) folder. Copy one into Sky an
 
 ## Feedback
 
-Found a bug or want a feature? [Open an issue](https://github.com/jonextraincom-bit/tabentic/issues). If Tabentic saves you time, a ⭐ helps other people find it.
+Found a bug or want a feature? [Open an issue](https://github.com/jonextraincom-bit/tabentic/issues); see [CONTRIBUTING.md](CONTRIBUTING.md) for how to write a useful report. If Tabentic saves you time, a ⭐ helps other people find it.
