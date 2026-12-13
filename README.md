@@ -19,6 +19,12 @@ Made for Etsy sellers, freelancers and small online shops who are tired of copy-
 
 ---
 
+## Watch Tabentic in action
+
+[![Watch Tabentic: AI agent reads any website for you (live demo)](https://img.youtube.com/vi/ZV2AHm7Pj9w/maxresdefault.jpg)](https://youtu.be/ZV2AHm7Pj9w)
+
+A 90-second live demo: Tabentic reads a real website in your tabs, Sky answers out loud, and builds a to-do list from the page.
+
 ## Screenshots
 
 Public, signed-out pages on [tabentic.com](https://www.tabentic.com), captured December 5, 2026.
