@@ -1,8 +1,19 @@
+<p align="center"><img src="docs/assets/tabentic-banner.png" alt="Tabentic: your AI agent inside your Chrome tabs. You approve every step." width="720"></p>
+
 # Tabentic: an AI agent inside your Chrome tabs
 
-Tell Sky what you need in plain words, typed or spoken. She opens the sites, reads them, does the work and explains what she found. **You approve every click.**
+**Tabentic is an AI Chrome extension and browser agent with Sky, a voice assistant that reads the tabs you choose, researches and compares pages, and does tab automation for you. You approve every click.**
+
+Tell Sky what you need in plain words, typed or spoken. She reads live pages, answers out loud in her Cartesia voice or in text, and explains what she found. Nothing is clicked, typed or submitted until you approve it.
 
 Made for Etsy sellers, freelancers and small online shops who are tired of copy-pasting pages into ChatGPT and repeating the same research every week.
+
+<p align="center">
+<a href="https://chromewebstore.google.com/detail/tabentic-connector/mflkmacalibfeiopafmehigedobihcjg"><img src="https://img.shields.io/badge/Chrome%20Web%20Store-Tabentic%20Connector-4285F4?logo=googlechrome&logoColor=white" alt="Tabentic Connector on the Chrome Web Store"></a>
+<a href="https://www.tabentic.com"><img src="https://img.shields.io/badge/Website-tabentic.com-14b8a6" alt="tabentic.com"></a>
+<a href="https://www.tabentic.com/pricing"><img src="https://img.shields.io/badge/Free%20plan-3%20tasks%2C%20no%20signup-22c55e" alt="Free plan: 3 tasks, no signup"></a>
+<a href="LICENSE"><img src="https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey" alt="License: CC BY 4.0"></a>
+</p>
 
 **[Try it free, no signup](https://www.tabentic.com/app)** · [Add the Chrome extension](https://www.tabentic.com/install) · [Chrome Web Store](https://chromewebstore.google.com/detail/tabentic-connector/mflkmacalibfeiopafmehigedobihcjg) · [Pricing](https://www.tabentic.com/pricing)
 
@@ -20,6 +31,16 @@ Public, signed-out pages on [tabentic.com](https://www.tabentic.com), captured D
 |---|---|
 | ![Install the Tabentic Connector](docs/screenshots/install.png) | ![Support page and contact form](docs/screenshots/support.png) |
 
+## What Tabentic does
+
+- **Reads the tab you choose.** Sky reads the live page in a tab you pick and answers questions about it.
+- **Talks back.** She answers out loud in her Cartesia voice, or in text. Tap the mic and speak, or type.
+- **Summarizes.** Pages, PDFs and articles, plus YouTube videos with timestamps.
+- **Compares.** Product pages side by side, with price, specs and trade-offs in one table.
+- **Researches.** For questions like "why" or "compare", Sky can search and read related pages in background tabs, then answer with evidence cited from the pages she read.
+- **Acts, with your approval.** She shows her plan first and asks before any click, type, submit, post or buy.
+- **Watches and schedules.** Page watches and scheduled checks, which you approve once.
+
 ## Meet Sky, your voice guide
 
 - **Talks with you, hands-free.** Tap the mic and speak, or type. Cut her off any time and she picks up where she left off.
@@ -30,7 +51,7 @@ Public, signed-out pages on [tabentic.com](https://www.tabentic.com), captured D
 - **Fills in forms with you.** Sky can fill out a form for you, but only after you say yes, and she asks again before anything is submitted.
 - **Fast.** Common questions are answered instantly. Bigger answers start streaming in about a second.
 
-## What Sky does
+## Example questions
 
 | You say | Sky does |
 |---|---|
@@ -45,13 +66,17 @@ Public, signed-out pages on [tabentic.com](https://www.tabentic.com), captured D
 | "Write a blog post about…" | Writes an original post that cites at least two sources she read, and saves it as a draft |
 | "Help me set up my YouTube channel" | Fills in your channel name, description and links for you to review. Publishing stays with you |
 
-## How a job works
+For Etsy sellers, the [Etsy shop checkup recipe](recipes/etsy-shop-checkup.md) and [competitor check recipe](recipes/competitor-check.md) are ready to copy into Sky.
 
-1. **You ask** in your own words, typed or spoken.
-2. **Sky shows her plan** and her recommendation. You can change it before she starts.
-3. **You decide:** Run now, Pre-approve and schedule, or Ask me each time.
-4. **Sky does the work** in your own Chrome tabs and narrates each step. Stop is always one tap away.
-5. **Sky explains the result**, closes the tabs she opened and asks what you want next.
+## How it works
+
+1. **Install.** Add the free Tabentic Connector from the [Chrome Web Store](https://chromewebstore.google.com/detail/tabentic-connector/mflkmacalibfeiopafmehigedobihcjg). It takes about a minute.
+2. **Attach a tab.** Choose the tab or tabs you want Sky to use. Nothing else is touched.
+3. **Ask.** Type or say what you need in your own words.
+4. **Approve.** Sky shows her plan. Every click, type or submit waits for your Approve. Stop is always one tap away.
+5. **Get the result.** Sky explains what she found, closes the tabs she opened and asks what you want next.
+
+For bigger jobs you can also choose Run now, Pre-approve and schedule, or Ask me each time.
 
 ## Safety, plainly
 
@@ -60,7 +85,17 @@ Public, signed-out pages on [tabentic.com](https://www.tabentic.com), captured D
 - No bulk likes, follows, comments or DMs on social sites. Sky drafts, you post.
 - You choose which tabs Sky may use. Sites in "Never act on these sites" are blocked completely.
 
-## Pricing
+## Free plan
+
+The free plan is small, so you can try Tabentic before paying:
+
+- 3 tasks without an account
+- 10 action tasks a month when signed in
+
+Reading tasks such as summaries and questions are separate from action tasks (anything that clicks, types or submits). Paid plans start at $9/month; see the [pricing page](https://www.tabentic.com/pricing).
+
+<details>
+<summary>All plans</summary>
 
 | Plan | Price | Highlights |
 |---|---|---|
@@ -69,7 +104,9 @@ Public, signed-out pages on [tabentic.com](https://www.tabentic.com), captured D
 | **Pro** | **$19/mo** | **7-day free trial, no card.** 500 action tasks, long tasks up to 30 pages, schedules and workflows |
 | Power | $39/mo | 2,000 action tasks, up to 80 pages per task, strongest model for complex actions |
 
-Monthly billing, cancel in one click. Details on the [pricing page](https://www.tabentic.com/pricing).
+Monthly billing, cancel in one click.
+
+</details>
 
 ## Privacy, in short
 
@@ -86,13 +123,21 @@ Ready-to-use prompts are in the [recipes](recipes/) folder. Copy one into Sky an
 
 ## Requirements
 
-- Google Chrome on a computer for tasks in your tabs (the free [Tabentic Connector](https://www.tabentic.com/install) extension, also on the [Chrome Web Store](https://chromewebstore.google.com/detail/tabentic-connector/mflkmacalibfeiopafmehigedobihcjg)).
+- Google Chrome on a computer (desktop Chrome) for tasks in your tabs, with the free [Tabentic Connector](https://www.tabentic.com/install) extension, also on the [Chrome Web Store](https://chromewebstore.google.com/detail/tabentic-connector/mflkmacalibfeiopafmehigedobihcjg).
 - Tours and questions with Sky also work on phones and tablets.
 
 ## What's new
 
 - **Dec 6, 2026:** Video Studio (promo videos, Etsy listing videos, YouTube Shorts, thumbnails and product images, rendered on your computer). Research-and-draft for Etsy listings, blog posts and YouTube channel setup, always draft-only with your approval. Sky now highlights whatever she's explaining, rotates her demos, closes herself when you're done, and fills forms only after a yes. One new logo across the whole site.
 - **Dec 2026:** Sky speaks first and introduces herself, full guided tours with demos, faster answers, and she now asks before bigger or risky jobs.
+
+## Links
+
+- Website: [tabentic.com](https://www.tabentic.com)
+- App: [tabentic.com/app](https://www.tabentic.com/app)
+- Chrome Web Store: [Tabentic Connector](https://chromewebstore.google.com/detail/tabentic-connector/mflkmacalibfeiopafmehigedobihcjg)
+- Pricing: [tabentic.com/pricing](https://www.tabentic.com/pricing)
+- Privacy Policy: [tabentic.com/privacy](https://www.tabentic.com/privacy)
 
 ## Feedback
 
